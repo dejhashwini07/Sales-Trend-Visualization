@@ -15,9 +15,9 @@ Matplotlib
 Seaborn
 Jupyter Notebook
 Project Files
-sales_data (1).csv – Sales dataset.
-Sales_Trend_Visualization – Sales trend analysis and visualization.
-Sales_Analytics_Dashboard – Sales analytics dashboard.
+sales_data (1).csv - Sales dataset.
+Sales_Trend_Visualization - Sales trend analysis and visualization.
+Sales_Analytics_Dashboard - Sales analytics dashboard.
 Key Learnings
 Data cleaning and preprocessing.
 Exploratory Data Analysis (EDA).
