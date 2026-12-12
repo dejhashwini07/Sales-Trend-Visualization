@@ -27,7 +27,7 @@ This project focuses on analyzing sales data using Python to identify sales tren
 - Data visualization.
 - Extracting insights from sales data.
 
-##Internship ID: CIS822
+## Internship ID: CIS822
 
 ## Project Status
 Completed
