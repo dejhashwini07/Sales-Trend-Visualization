@@ -23,6 +23,4 @@ Data cleaning and preprocessing.
 Exploratory Data Analysis (EDA).
 Data visualization.
 Extracting insights from sales data.
-Author
-
-GitHub: Your GitHub Profile
+projec status:completed
